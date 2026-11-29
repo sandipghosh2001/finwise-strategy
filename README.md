@@ -1,4 +1,4 @@
-# FinWise, A Product-Led Growth Strategy
+# FinWise, A Product-Led Growth Strategy by Sandip Ghosh
 
 > _(one-line growth thesis)_
 
